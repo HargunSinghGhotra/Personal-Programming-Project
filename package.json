@@ -1,0 +1,25 @@
+{
+  "name": "silo-game",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Silo: The Great Restart — A 3D first-person survival adventure game built with Babylon.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["game", "babylonjs", "3d", "silo"],
+  "author": "Hargun Singh Ghotra",
+  "license": "ISC",
+  "dependencies": {
+    "babylonjs": "^7.54.3",
+    "babylonjs-gui": "^7.54.3",
+    "babylonjs-loaders": "^7.54.3"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "vite": "^8.0.10"
+  }
+}
