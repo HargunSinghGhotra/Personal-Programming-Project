@@ -1,0 +1,17 @@
+{
+  "name": "silo-game",
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "dev-server",
+      "command": "npm run dev -- --host",
+      "description": "Vite dev server for the Silo game, served on port 5173."
+    }
+  ],
+  "ports": [
+    {
+      "name": "vite",
+      "port": 5173
+    }
+  ]
+}
